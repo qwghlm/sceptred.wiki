@@ -33,7 +33,6 @@ Things still to do...
 ### Integrations
 
 * Update Travis CI to be Docker-based so we are consistent throughout?
-* Dependabot/Snyk?
 * Sentry: add support for backend error tracking (plus possibly LogRocket?)
 * Testing: Add Browserstack/Sauce support?
 
