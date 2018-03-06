@@ -15,10 +15,10 @@ Things still to do...
 
 * <s>Add caching to dynamic endpoint</s>
 * Convert OS data files into Gob or similar binaries
- * Reduce precision from float to int
- * Files can be one per major grid square
- * Chance to delete any that are just sea
- * Data files live on Git LFS?
+    * Reduce precision from float to int
+    * Files can be one per major grid square
+    * Chance to delete any that are just sea
+    * Data files live on Git LFS?
 
 ### Testing
 
