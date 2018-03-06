@@ -28,12 +28,14 @@ Things still to do...
 ### Deployment
 
 * Remodel Docker so all dev and production is done through Docker(?)
-* More caching in Docker by adding proper package management
+* More caching in Docker by adding proper Go package management?
 
 ### Integrations
 
 * Update Travis CI to be Docker-based so we are consistent throughout?
-* Add Browserstack/Sauce support?
+* Dependabot/Snyk?
+* Sentry: add support for backend error tracking (plus possibly LogRocket?)
+* Testing: Add Browserstack/Sauce support?
 
 ### Production
 
