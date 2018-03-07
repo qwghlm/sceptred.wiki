@@ -7,9 +7,12 @@ Things still to do...
 * Make frontend fully dynamic & reactive according to camera frustrum
 * Add debugger: https://github.com/mrdoob/three.js/blob/master/examples/webgl_buffergeometry.html#L39
 * Add form controls/navigation
+    * Use Riot? http://riotjs.com
 * Add stitching of grid squares
 * Add altitude-based coloring?
-* Adaptive resolution change
+    * http://gka.github.io/chroma.js/
+* Adaptive level-of-detail change
+    * https://threejs.org/docs/index.html#api/objects/LOD
 * Service workers?
 
 ### Backend
@@ -21,10 +24,21 @@ Things still to do...
     * Chance to delete any that are just sea
     * Data files live on Git LFS?
 
+### Design/interface
+
+* Icon & Favicon
+* Cross-browser testing
+* Mobile testing
+* Is Spectre the best CSS Framework?
+
+### Documentation
+
+* Write README
+
 ### Testing
 
 * Better coverage of main app: split render layer and math layer, perhaps?
-* Puppeteer testing for render  layer
+* Puppeteer testing for render layer
 * Proper mocks to split testing out
 
 ### Deployment
@@ -41,17 +55,8 @@ Things still to do...
 ### Production
 
 * Double-check 12F status
+* Analyze output code for bloat, unnecessary weight
 * Deploy to a server as a demo on Google App Engine (as a custom Docker image)
 * Use nginx not Golang for webapp?
 * Add test to fail if non-production code deployed
 
-### Design/interface
-
-* Icon & Favicon
-* Cross-browser testing
-* Mobile testing
-* Is Spectre the best CSS Framework?
-
-### Documentation
-
-* Write README
