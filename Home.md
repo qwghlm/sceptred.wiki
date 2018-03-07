@@ -48,15 +48,16 @@ Things still to do...
 
 ### Integrations
 
-* Update Travis CI to be Docker-based so we are consistent throughout?
+* Update Travis CI to be Docker-based so we are consistent throughout
 * Sentry: add support for backend error tracking (plus possibly LogRocket?)
 * Testing: Add Browserstack/Sauce support?
 
 ### Production
 
-* Double-check 12F status
-* Analyze output code for bloat, unnecessary weight
+* Analyze output JS code for bloat, unnecessary weight
 * Deploy to a server as a demo on Google App Engine (as a custom Docker image)
+* Double-check 12F status
+    * Better dependency management in Go
+    * Check logging is satisfactory (Stackdriver logging)
 * Use nginx not Golang for webapp?
 * Add test to fail if non-production code deployed
-
