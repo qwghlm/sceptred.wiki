@@ -27,13 +27,16 @@ Things still to do...
 ### Design/interface
 
 * Icon & Favicon
-* Cross-browser testing
+* Cross-browser testing: https://caniuse.com/#search=webgl
 * Mobile testing
 * Is Spectre the best CSS Framework?
 
 ### Documentation
 
 * Write README
+    * Installation
+    * Demo
+    * List of integrations
 
 ### Testing
 
