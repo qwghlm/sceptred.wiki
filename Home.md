@@ -4,7 +4,8 @@ Things still to do...
 
 ### Frontend
 
-* Make frontend fully dynamic & reactive according to camera frustrum
+* A nice-to-have would be better sorting by distance
+* Add the sea to this
 * Add debugger: https://github.com/mrdoob/three.js/blob/master/examples/webgl_buffergeometry.html#L39
 * Add form controls/navigation
     * Use Riot? http://riotjs.com
