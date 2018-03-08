@@ -6,10 +6,12 @@ Things still to do...
 
 * A nice-to-have would be better sorting by distance
 * Add the sea to this
+    * Initial makeweight: do not show any points < 0m, add in a standard plane
+    * Make allowance for land below sea-level? 
 * Add debugger: https://github.com/mrdoob/three.js/blob/master/examples/webgl_buffergeometry.html#L39
 * Add form controls/navigation
     * Use Riot? http://riotjs.com
-* Add stitching of grid squares
+* Add stitching between grid squares
 * Add altitude-based coloring?
     * http://gka.github.io/chroma.js/
 * Adaptive level-of-detail change
@@ -18,7 +20,6 @@ Things still to do...
 
 ### Backend
 
-* <s>Add caching to dynamic endpoint</s>
 * Convert OS data files into Gob or similar binaries
     * Reduce precision from float to int: 40000 ints ~= 80kB per minor square
     * Files can be one per major grid square: ~8MB per major square
