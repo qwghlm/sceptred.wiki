@@ -5,8 +5,7 @@ Things still to do...
 ### Frontend
 
 * A nice-to-have would be better sorting by distance
-* Add the sea to this
-    * Initial makeweight: do not show any points < 0m, add in a standard plane
+* Better sea-handling...
     * Make allowance for land below sea-level? 
 * Add debugger: https://github.com/mrdoob/three.js/blob/master/examples/webgl_buffergeometry.html#L39
 * Add form controls/navigation
