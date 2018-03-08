@@ -11,6 +11,7 @@ Things still to do...
 * Add debugger: https://github.com/mrdoob/three.js/blob/master/examples/webgl_buffergeometry.html#L39
 * Add form controls/navigation
     * Use Riot? http://riotjs.com
+    * Or https://github.com/infernojs/inferno
 * Add stitching between grid squares
 * Add altitude-based coloring?
     * http://gka.github.io/chroma.js/
