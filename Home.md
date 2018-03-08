@@ -15,8 +15,8 @@ Things still to do...
 * Add stitching between grid squares
 * Add altitude-based coloring?
     * http://gka.github.io/chroma.js/
-* Adaptive level-of-detail change
-    * https://threejs.org/docs/index.html#api/objects/LOD
+* <s>Adaptive level-of-detail change https://threejs.org/docs/index.html#api/objects/LOD</s>
+* Compatibility/older versions of ES
 * Service workers?
 
 ### Backend
