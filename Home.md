@@ -2,20 +2,29 @@
 
 Things still to do...
 
-### Frontend
+### Renderer
 
-* A nice-to-have would be better sorting by distance
-* Better sea-handling...
-    * Make allowance for land below sea-level? 
+* Better sea-handling - make allowance for land below sea-level? 
 * Add debugger: https://github.com/mrdoob/three.js/blob/master/examples/webgl_buffergeometry.html#L39
+* Add stitching between grid squares
+* Add altitude-based coloring
+    * http://gka.github.io/chroma.js/
+* <s>Adaptive level-of-detail change https://threejs.org/docs/index.html#api/objects/LOD</s>
+* Small things
+    * Better sorting by distance
+
+### Design/interface
+
 * Add form controls/navigation
     * Use Riot? http://riotjs.com
     * Or https://github.com/infernojs/inferno
-* Add stitching between grid squares
-* Add altitude-based coloring?
-    * http://gka.github.io/chroma.js/
-* <s>Adaptive level-of-detail change https://threejs.org/docs/index.html#api/objects/LOD</s>
-* Compatibility/older versions of ES
+* Icon & Favicon
+* Cross-browser testing: https://caniuse.com/#search=webgl
+* Mobile test
+* Make 
+* Is Spectre the best CSS Framework?
+* Check compatibility, older versions of ES, error handling for those that are not compatible
+    * https://caniuse.com/#feat=webgl vs. http://kangax.github.io/compat-table/es6/
 * Service workers?
 
 ### Backend
@@ -26,13 +35,6 @@ Things still to do...
     * Chance to delete any that are just sea
     * Data files live on Git LFS?
 
-### Design/interface
-
-* Icon & Favicon
-* Cross-browser testing: https://caniuse.com/#search=webgl
-* Mobile testing
-* Is Spectre the best CSS Framework?
-
 ### Documentation
 
 * Write README
@@ -42,9 +44,9 @@ Things still to do...
 
 ### Testing
 
-* Better coverage of main app: split render layer and math layer, perhaps?
 * Puppeteer testing for render layer
-* Proper mocks to split testing out
+    * Split out unit & E2E tests
+* Full mocks in client-side unit tests
 
 ### Deployment
 
