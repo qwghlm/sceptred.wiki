@@ -5,7 +5,7 @@ Things still to do...
 ### Renderer
 
 * Better sea-handling - make allowance for land below sea-level
-* Add debugger: https://github.com/mrdoob/three.js/blob/master/examples/webgl_buffergeometry.html#L39
+* Add debugger if `debug` is set to true: https://github.com/mrdoob/stats.js
 * Add stitching between grid squares
 * Add altitude-based coloring
     * http://gka.github.io/chroma.js/
