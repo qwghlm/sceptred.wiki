@@ -38,6 +38,8 @@ Goal: A high (>90%) test coverage of backend
 
 * Cross-browser testing on local machine including mobile
 * Check compatibility, older versions of ES, error handling for those that are not compatible
+    * https://caniuse.com/#feat=webgl vs. http://kangax.github.io/compat-table/es6/
+    * Fallback for incompatible browsers
 
 ## v0.0.5: Deployable
 
@@ -91,4 +93,3 @@ https://semaphoreci.com/community/tutorials/how-to-deploy-a-go-web-application-w
 * Misc small things
     * Better sorting by distance on camera
 * Geolocation?
-    * https://caniuse.com/#feat=webgl vs. http://kangax.github.io/compat-table/es6/
