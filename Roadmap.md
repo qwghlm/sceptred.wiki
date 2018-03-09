@@ -9,7 +9,9 @@
 * Puppeteer testing for render layer
     * Split out unit & E2E tests
 * Full mocks in client-side unit tests
-* A high (>90%) test coverage of frontend
+* Fix README
+
+Goal: A high (>90%) test coverage of frontend
 
 ## v0.0.2: Improved backend
 
@@ -22,6 +24,8 @@
     * Chance to delete any that are 100% sea
     * Data files live on Git LFS https://git-lfs.github.com/
 
+Goal: A high (>90%) test coverage of backend
+
 ## v0.0.3: Full frontend functionality
 
 * Add form controls/navigation
@@ -32,7 +36,7 @@
 
 ## v0.0.4: Cross-browser tested
 
-* Cross-browser testing including mobile
+* Cross-browser testing on local machine including mobile
 * Check compatibility, older versions of ES, error handling for those that are not compatible
 
 ## v0.0.5: Deployable
