@@ -4,8 +4,9 @@ Things still to do...
 
 ### Renderer
 
-* Better sea-handling - make allowance for land below sea-level
 * Add debugger if `debug` is set to true: https://github.com/mrdoob/stats.js
+
+* Better sea-handling - make allowance for land below sea-level
 * Add stitching between grid squares
 * Add altitude-based coloring
     * http://gka.github.io/chroma.js/
