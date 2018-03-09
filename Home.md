@@ -93,3 +93,8 @@ https://semaphoreci.com/community/tutorials/how-to-deploy-a-go-web-application-w
 * Misc small things
     * Better sorting by distance on camera
 * Geolocation?
+
+## v0.0.12 Get ready for the big-time
+
+* Audit every file, check everything is working fine, and every line of code is there for a reason
+* Move to a alpha-release (0.1.0-alpha)
