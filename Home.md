@@ -12,6 +12,7 @@ Things still to do...
 * <s>Adaptive level-of-detail change https://threejs.org/docs/index.html#api/objects/LOD</s>
 * Small things
     * Better sorting by distance
+    * Bet
 
 ### Design/interface
 
@@ -20,10 +21,9 @@ Things still to do...
     * Or https://github.com/infernojs/inferno
 * Geolocation?
 * Icon & Favicon
-* Cross-browser testing: https://caniuse.com/#search=webgl
-* Mobile test
-* Make 
-* Is Spectre the best CSS Framework?
+* Cross-browser testing including mobile
+* Better detection script (use Modernizr's not Three's)
+* Resize handler
 * Check compatibility, older versions of ES, error handling for those that are not compatible
     * https://caniuse.com/#feat=webgl vs. http://kangax.github.io/compat-table/es6/
 * Service workers?
