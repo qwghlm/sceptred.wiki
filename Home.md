@@ -30,10 +30,14 @@ Things still to do...
 ### Backend
 
 * Convert OS data files into Gob or similar binaries
-    * Reduce precision from float to int: 40000 ints ~= 80kB per minor square
+    * walk through each folder https://golang.org/pkg/path/filepath/#Walk
     * Files can be one per major grid square: ~8MB per major square
+    * save to Gob http://www.robotamer.com/code/go/gotamer/gob.html
+
+* Optimisations:
+    * Reduce precision from float to int: 40000 ints ~= 80kB per minor square
     * Chance to delete any that are just sea
-    * Data files live on Git LFS?
+    * Data files live on Git LFS https://git-lfs.github.com/
 
 ### Documentation
 
