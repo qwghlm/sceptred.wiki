@@ -5,7 +5,6 @@ Things still to do...
 ### Renderer
 
 * Add debugger if `debug` is set to true: https://github.com/mrdoob/stats.js
-
 * Better sea-handling - make allowance for land below sea-level
 * Add stitching between grid squares
 * Add altitude-based coloring
