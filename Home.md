@@ -2,10 +2,8 @@
 
 ## v0.0.1: Basic functionality
 
-* Add debugger if `debug` is set to true: https://github.com/mrdoob/stats.js
-* Icon & Favicon
-* Better detection script (use Modernizr's not Three's)
 * Resize handler
+* Icon & Favicon
 * Puppeteer testing for render layer
     * Split out unit & E2E tests
 * Full mocks in client-side unit tests
