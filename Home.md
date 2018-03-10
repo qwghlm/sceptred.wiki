@@ -2,7 +2,6 @@
 
 ## v0.0.1: Basic functionality
 
-* Resize handler
 * Icon & Favicon
 * Puppeteer testing for render layer
     * Split out unit & E2E tests
