@@ -2,14 +2,7 @@
 
 ## v0.0.2: Improved backend
 
-* Convert OS data files into Gob or similar binaries
-    * walk through each folder https://golang.org/pkg/path/filepath/#Walk
-    * Files can be one per major grid square: ~8MB per major square
-    * save to Gob http://www.robotamer.com/code/go/gotamer/gob.html
-* Optimisations:
-    * Reduce precision from float to int: 40000 ints ~= 80kB per minor square
-    * Chance to delete any that are 100% sea
-    * Data files live on Git LFS https://git-lfs.github.com/
+* Improve performance of Gob files
 
 Goal: A high (>90%) test coverage of backend
 
