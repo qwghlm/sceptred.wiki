@@ -3,9 +3,7 @@
 ## v0.0.1: Basic functionality
 
 * Puppeteer testing for render layer
-    * Split out unit & E2E tests
-* Full mocks in client-side unit tests
-* Fix README
+* Split out unit & E2E tests
 
 Goal: A high (>90%) test coverage of frontend
 
