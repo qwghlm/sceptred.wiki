@@ -19,6 +19,7 @@ Goal: A high (>90%) test coverage of backend
     * Use Riot? http://riotjs.com
     * Or https://github.com/infernojs/inferno
     * Or https://preactjs.com
+    * https://engineering.linkedin.com/blog/2018/03/how-we-built-the-same-app-twice-with-preact-and-glimmerjs
 * Check frontend production size
 
 ## v0.0.4: Cross-browser tested
