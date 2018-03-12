@@ -5,7 +5,7 @@
 * Puppeteer testing for render layer
 * Split out unit & E2E tests
 
-Goal: A high (>90%) test coverage of frontend
+Goal: A high (>90%) test coverage of frontend ✅
 
 ## v0.0.2: Improved backend
 
