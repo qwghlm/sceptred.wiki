@@ -1,12 +1,5 @@
 # Roadmap/Milestones
 
-## v0.0.1: Basic functionality
-
-* Puppeteer testing for render layer
-* Split out unit & E2E tests
-
-Goal: A high (>90%) test coverage of frontend ✅
-
 ## v0.0.2: Improved backend
 
 * Convert OS data files into Gob or similar binaries
@@ -52,6 +45,7 @@ https://semaphoreci.com/community/tutorials/how-to-deploy-a-go-web-application-w
     * https://saucelabs.com/open-source
     * https://docs.travis-ci.com/user/sauce-connect/
     * https://docs.travis-ci.com/user/browserstack/
+* E2E tests, either here or using Puppeteer
 
 ## v0.0.7 A better renderer
 
