@@ -2,9 +2,9 @@
 
 ## v0.0.2: Improved backend
 
-* Remove files from Git LFS (too expensive) and move to S3. Add install.sh script
+* Move compiled DB file to S3. Update install.sh script
 
-Goal: A high (>90%) test coverage of backend
+Goal: A high (>90%) test coverage of backend ✅
 
 ## v0.0.3: Full frontend functionality
 
