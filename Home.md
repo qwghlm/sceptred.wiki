@@ -9,7 +9,7 @@ Goal: A high (>90%) test coverage of backend
 
 ## v0.0.3: Full frontend functionality
 
-* Add form controls/navigation
+* Add form controls & navigation
     * Let's try https://preactjs.com
     * https://engineering.linkedin.com/blog/2018/03/how-we-built-the-same-app-twice-with-preact-and-glimmerjs
     * https://dominicstpierre.com/how-to-start-with-typescript-and-preact-a9ea3e0ba4dc
@@ -18,26 +18,25 @@ Goal: A high (>90%) test coverage of backend
 ## v0.0.4: Cross-browser tested
 
 * Cross-browser testing on local machine
-    * **Desktop:** Chrome, Firefox, Safari, Edge IE11, Opera(?)
-    * **Mobile:** iOS, Chrome Mobile, Firefox Mobile
+    * **Desktop:** Chrome, Firefox, Safari, Edge, IE11, Opera(?)
+    * **Mobile:** iOS, Chrome Mobile, Firefox Mobile, UC Browser
 * A less crappy/convoluted way of getting Modernizr in
     * https://github.com/TypeStrong/ts-loader/issues/239#issuecomment-271986011
 * Check compatibility and error handling for those that are not compatible
-    * IE10, Opera Mini
+    * IE10, Opera Mini, Android Browser
 
 ## v0.0.5: Deployable
 
-* Remodel Docker so all dev and production is done through Docker(?)
+* Double-check Docker deployment still works
+* Remodel Docker so all dev and production is done through Docker
 https://semaphoreci.com/community/tutorials/how-to-deploy-a-go-web-application-with-docker
 * More caching in Docker by adding proper Go package management? https://github.com/golang/dep
-* Bundle binary files?
-    * https://stackoverflow.com/questions/13904441/whats-the-best-way-to-bundle-static-resources-in-a-go-program
-    * https://stackoverflow.com/questions/30059122/deploying-golang-web-app-static-files-with-docker-container
 
 ## v0.0.6: Integrations fully added
 
 * Update Travis CI to be Docker-based so we are consistent throughout
 * Sentry: add support for backend error tracking (plus possibly LogRocket?)
+    * Update Go code to properly log errors
 * Testing: Add Browserstack/Sauce support?
     * https://saucelabs.com/open-source
     * https://docs.travis-ci.com/user/sauce-connect/
@@ -58,8 +57,8 @@ https://semaphoreci.com/community/tutorials/how-to-deploy-a-go-web-application-w
 ## v0.0.9 Documented
 
 * Write README
+    * Architecture
     * Installation
-    * Demo
     * List of integrations
 
 ## v0.0.10 Deployed in production
