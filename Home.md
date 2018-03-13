@@ -22,6 +22,7 @@ Goal: A high (>90%) test coverage of backend
     * **Mobile:** iOS, Chrome Mobile, Firefox Mobile, UC Browser
 * A less crappy/convoluted way of getting Modernizr in
     * https://github.com/TypeStrong/ts-loader/issues/239#issuecomment-271986011
+* Fix Stats by directly importing https://github.com/mrdoob/stats.js/blob/master/src/Stats.js
 * Check compatibility and error handling for those that are not compatible
     * IE10, Opera Mini, Android Browser
 
