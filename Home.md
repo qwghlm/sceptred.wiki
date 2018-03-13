@@ -1,11 +1,5 @@
 # Roadmap/Milestones
 
-## v0.0.2: Improved backend
-
-* Move compiled DB file to S3. Update install.sh script
-
-Goal: A high (>90%) test coverage of backend ✅
-
 ## v0.0.3: Full frontend functionality
 
 * Add form controls & navigation
