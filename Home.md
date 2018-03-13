@@ -4,6 +4,7 @@
 
 * Fix JS unit tests
 * Update Travis unit tests to ignore test file
+* Remove files from Git LFS (too expensive) and use S3 instead
 
 Goal: A high (>90%) test coverage of backend
 
