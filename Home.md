@@ -2,8 +2,6 @@
 
 ## v0.0.2: Improved backend
 
-* Fix JS unit tests
-* Update Travis unit tests to ignore test file
 * Remove files from Git LFS (too expensive) and move to S3. Add install.sh script
 
 Goal: A high (>90%) test coverage of backend
