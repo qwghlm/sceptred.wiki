@@ -2,25 +2,28 @@
 
 ## v0.0.2: Improved backend
 
-* Improve performance of Gob files
+* Fix JS unit tests
+* Update Travis unit tests to ignore test file
 
 Goal: A high (>90%) test coverage of backend
 
 ## v0.0.3: Full frontend functionality
 
 * Add form controls/navigation
-    * Use Riot? http://riotjs.com
-    * Or https://github.com/infernojs/inferno
-    * Or https://preactjs.com
+    * Let's try https://preactjs.com
     * https://engineering.linkedin.com/blog/2018/03/how-we-built-the-same-app-twice-with-preact-and-glimmerjs
+    * https://dominicstpierre.com/how-to-start-with-typescript-and-preact-a9ea3e0ba4dc
 * Check frontend production size
 
 ## v0.0.4: Cross-browser tested
 
-* Cross-browser testing on local machine including mobile
-* Check compatibility, older versions of ES, error handling for those that are not compatible
-    * https://caniuse.com/#feat=webgl vs. http://kangax.github.io/compat-table/es6/
-    * Fallback for incompatible browsers
+* Cross-browser testing on local machine
+    * **Desktop:** Chrome, Firefox, Safari, Edge IE11, Opera(?)
+    * **Mobile:** iOS, Chrome Mobile, Firefox Mobile
+* A less crappy/convoluted way of getting Modernizr in
+    * https://github.com/TypeStrong/ts-loader/issues/239#issuecomment-271986011
+* Check compatibility and error handling for those that are not compatible
+    * IE10, Opera Mini
 
 ## v0.0.5: Deployable
 
