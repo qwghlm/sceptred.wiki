@@ -2,10 +2,7 @@
 
 ## v0.0.3: Full frontend functionality
 
-* Add form controls & navigation
-    * Let's try https://preactjs.com
-    * https://engineering.linkedin.com/blog/2018/03/how-we-built-the-same-app-twice-with-preact-and-glimmerjs
-    * https://dominicstpierre.com/how-to-start-with-typescript-and-preact-a9ea3e0ba4dc
+* Convert Map & BaseMap to React components
 * Check frontend production size
 
 ## v0.0.4: Cross-browser tested
