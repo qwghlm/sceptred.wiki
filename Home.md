@@ -3,10 +3,7 @@
 ## v0.0.3: Full frontend functionality
 
 * Write tests for components and new functionality
-* Delete world.test.js and make sure coverage is still OK
-* A less crappy/convoluted way of getting Modernizr in
-    * https://github.com/TypeStrong/ts-loader/issues/239#issuecomment-271986011
-* Fix typing for stats.js
+* Temporarily delete world.test.js and make sure coverage is still OK
 
 ## v0.0.4: Cross-browser tested
 
