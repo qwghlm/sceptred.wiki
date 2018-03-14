@@ -3,7 +3,7 @@
 ## v0.0.3: Full frontend functionality
 
 * Convert Map & BaseMap to React components
-* Check frontend production size
+* Create new `components` directory
 
 ## v0.0.4: Cross-browser tested
 
