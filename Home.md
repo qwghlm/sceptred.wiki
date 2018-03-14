@@ -2,8 +2,8 @@
 
 ## v0.0.3: Full frontend functionality
 
-* Convert BaseMap to a `World` library file, get tests working again
 * Create new `components` directory
+* Add tests for `components`
 
 ## v0.0.4: Cross-browser tested
 
