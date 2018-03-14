@@ -4,6 +4,7 @@
 
 * Write tests for components and new functionality
 * Temporarily delete world.test.js and make sure coverage is still OK
+* Fix typing issue for Trackball
 
 ## v0.0.4: Cross-browser tested
 
