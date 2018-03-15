@@ -2,11 +2,7 @@
 
 ## v0.0.4: Cross-browser tested
 
-* Cross-browser testing on local machine
-    * **Desktop:** Chrome, Firefox, Safari, Edge, IE11, Opera(?)
-    * **Mobile:** iOS, Chrome Mobile, Firefox Mobile, UC Browser
-* Check compatibility and error handling for those that are not compatible
-    * IE10, Opera Mini, Android Browser
+* Fix positioning of FPS meter
 * Fix typing issue for Trackball
 
 ## v0.0.5: Deployable
