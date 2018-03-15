@@ -2,9 +2,9 @@
 
 ## v0.0.3: Full frontend functionality
 
-* Write tests for components and new functionality
-* Temporarily delete world.test.js and make sure coverage is still OK
-* Fix typing issue for Trackball
+* Complete tests for `lib` and `components`
+    * Temporarily delete world.test.js and make sure coverage is still OK
+* Wire up form output to map
 
 ## v0.0.4: Cross-browser tested
 
@@ -13,6 +13,7 @@
     * **Mobile:** iOS, Chrome Mobile, Firefox Mobile, UC Browser
 * Check compatibility and error handling for those that are not compatible
     * IE10, Opera Mini, Android Browser
+* Fix typing issue for Trackball
 
 ## v0.0.5: Deployable
 
