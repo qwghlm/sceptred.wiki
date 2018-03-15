@@ -2,8 +2,6 @@
 
 ## v0.0.3: Full frontend functionality
 
-* Complete tests for `lib` and `components`
-    * Temporarily delete world.test.js and make sure coverage is still OK
 * Wire up form output to map
 
 ## v0.0.4: Cross-browser tested
