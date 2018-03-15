@@ -1,9 +1,5 @@
 # Roadmap/Milestones
 
-## v0.0.3: Full frontend functionality
-
-* Wire up form output to map
-
 ## v0.0.4: Cross-browser tested
 
 * Cross-browser testing on local machine
