@@ -11,6 +11,8 @@
 * Remodel Docker so all dev and production is done through Docker
     * https://semaphoreci.com/community/tutorials/how-to-deploy-a-go-web-application-with-docker
     * https://medium.com/statuscode/golang-docker-for-development-and-production-ce3ad4e69673
+* Make into a multi-stage build?
+    * https://docs.docker.com/develop/develop-images/multistage-build/#use-multi-stage-builds
 * Add a docker-compose file to make config easier?
     * https://www.surenderthakran.com/articles/tech/dockerized-development-and-production-environment-golang
     * https://medium.com/@McMenemy/godorp-docker-compose-for-development-and-production-e37fe0a58d61
