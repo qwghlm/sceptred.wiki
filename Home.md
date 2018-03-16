@@ -1,8 +1,7 @@
 # Roadmap/Milestones
 
-## v0.0.4: Cross-browser tested
+## At an undetermined version
 
-* Fix positioning of FPS meter
 * Fix typing issue for Trackball
 
 ## v0.0.5: Deployable
@@ -28,6 +27,9 @@ https://semaphoreci.com/community/tutorials/how-to-deploy-a-go-web-application-w
 * Add stitching between grid squares
 * Add altitude-based coloring
     * http://gka.github.io/chroma.js/
+* Fix bad searches
+* UX on repeated searches
+* Don't show canvas until search is done?
 
 ## v0.0.8 Fully progressive webapp
 
