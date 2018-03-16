@@ -6,10 +6,16 @@
 
 ## v0.0.5: Deployable
 
-* Double-check Docker deployment still works
+* Add proper fatal error for lack of database
+
 * Remodel Docker so all dev and production is done through Docker
-https://semaphoreci.com/community/tutorials/how-to-deploy-a-go-web-application-with-docker
+    * https://semaphoreci.com/community/tutorials/how-to-deploy-a-go-web-application-with-docker
+    * https://medium.com/statuscode/golang-docker-for-development-and-production-ce3ad4e69673
+* Add a docker-compose file to make config easier?
+    * https://www.surenderthakran.com/articles/tech/dockerized-development-and-production-environment-golang
+    * https://medium.com/@McMenemy/godorp-docker-compose-for-development-and-production-e37fe0a58d61
 * More caching in Docker by adding proper Go package management? https://github.com/golang/dep
+    * https://dev.to/craigchilds94/hot-reloading-go-programswith-docker-glide--fresh
 
 ## v0.0.6: Integrations fully added
 
