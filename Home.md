@@ -24,13 +24,11 @@
 ## v0.0.6: Integrations fully added
 
 * Update Travis CI to be Docker-based so we are consistent throughout
-* Sentry: add support for backend error tracking (plus possibly LogRocket?)
-    * Update Go code to properly log errors
+* Sentry: Add support for error tracking both in backend and frontend
 * Testing: Add Browserstack/Sauce support?
     * https://saucelabs.com/open-source
     * https://docs.travis-ci.com/user/sauce-connect/
     * https://docs.travis-ci.com/user/browserstack/
-* E2E tests, either here or using Puppeteer
 
 ## v0.0.7 A better renderer
 
