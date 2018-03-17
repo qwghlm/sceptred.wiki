@@ -6,20 +6,16 @@
 
 ## v0.0.5: Deployable
 
-* Add proper fatal error for lack of database
-* Get rid of `SRCPATH` variable
 * Remodel Docker so all dev and production is done through Docker
     * https://semaphoreci.com/community/tutorials/how-to-deploy-a-go-web-application-with-docker
     * https://medium.com/statuscode/golang-docker-for-development-and-production-ce3ad4e69673
-* More caching in Docker by adding proper Go package management
-    * https://github.com/golang/dep
-    * https://dev.to/craigchilds94/hot-reloading-go-programswith-docker-glide--fresh
 * Add a docker-compose file to make config easier?
     * https://www.surenderthakran.com/articles/tech/dockerized-development-and-production-environment-golang
     * https://medium.com/@McMenemy/godorp-docker-compose-for-development-and-production-e37fe0a58d61
-* Make into a multi-stage build?
+* Make into a multi-stage build for dev and prod?
     * https://docs.docker.com/develop/develop-images/multistage-build/#use-multi-stage-builds
 * Get rid of `npm run serve` command
+* Get rid of `SRCPATH` variable?
 
 ## v0.0.6: Integrations fully added
 
