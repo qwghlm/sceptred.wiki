@@ -4,19 +4,6 @@
 
 * Fix typing issue for Trackball
 
-## v0.0.5: Deployable
-
-* Remodel Docker so all dev and production is done through Docker
-    * https://semaphoreci.com/community/tutorials/how-to-deploy-a-go-web-application-with-docker
-    * https://medium.com/statuscode/golang-docker-for-development-and-production-ce3ad4e69673
-* Add a docker-compose file to make config easier?
-    * https://www.surenderthakran.com/articles/tech/dockerized-development-and-production-environment-golang
-    * https://medium.com/@McMenemy/godorp-docker-compose-for-development-and-production-e37fe0a58d61
-* Make into a multi-stage build for dev and prod?
-    * https://docs.docker.com/develop/develop-images/multistage-build/#use-multi-stage-builds
-* Get rid of `npm run serve` command
-* Get rid of `SRCPATH` variable?
-
 ## v0.0.6: Integrations fully added
 
 * Update Travis CI to be Docker-based so we are consistent throughout
