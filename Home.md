@@ -7,8 +7,6 @@
 ## v0.0.7 A better renderer
 
 * Add stitching between grid squares
-* Better error handling on frontend - fix bad searches etc.
-* Don't show canvas until search is initiated?
 * Fix types for TypeScript
 
 ## v0.0.8 Fully progressive webapp
