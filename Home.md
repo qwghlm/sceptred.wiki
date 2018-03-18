@@ -6,6 +6,7 @@
 * Fix types for TypeScript
 * Fix typing issue for Trackball
 * Make sure JS test coverage is 100% or very near
+* TODOs including class property privacy
 
 ## v0.0.8 Documented
 
