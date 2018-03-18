@@ -1,27 +1,20 @@
 # Roadmap/Milestones
 
-## TBD
-
-* Fix typing issue for Trackball
-
 ## v0.0.7 A better renderer
 
 * Add stitching between grid squares
 * Fix types for TypeScript
+* Fix typing issue for Trackball
+* Make sure JS test coverage is 100% or very near
 
-## v0.0.8 Fully progressive webapp
-
-* Assess with Lighthouse https://developers.google.com/web/progressive-web-apps/checklist
-    * Get to full progressive: service workers?
-
-## v0.0.9 Documented
+## v0.0.8 Documented
 
 * Write README
     * Architecture
     * Installation
     * List of integrations
 
-## v0.0.10 Deployed in production
+## v0.0.9 Deployed in production
 
 * Double-check 12F status
     * Better dependency management in Go
@@ -30,6 +23,11 @@
 * Use nginx not Golang for webapp?
 * Deploy to a server as a demo on Google App Engine (as a custom Docker image)
 * Add test to fail if non-production code deployed
+
+## v0.0.10 Fully progressive webapp
+
+* Assess with Lighthouse https://developers.google.com/web/progressive-web-apps/checklist
+    * Get to full progressive: service workers?
 
 ## v0.0.11 Polish rough edges 
 
