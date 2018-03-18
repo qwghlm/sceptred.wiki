@@ -6,8 +6,10 @@
 
 ## v0.0.6: Integrations fully added
 
-* Update Travis CI to be Docker-based so we are consistent throughout
+* Fix testing so that only a small test DB is downloaded in Travis
 * Sentry: Add support for error tracking both in backend and frontend
+    * https://github.com/getsentry/raven-go
+    * https://docs.sentry.io/clients/javascript/install/
 * Testing: Add Browserstack/Sauce support?
     * https://saucelabs.com/open-source
     * https://docs.travis-ci.com/user/sauce-connect/
