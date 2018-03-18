@@ -4,13 +4,6 @@
 
 * Fix typing issue for Trackball
 
-## v0.0.6: Integrations fully added
-
-* Testing: Add Browserstack/Sauce support?
-    * https://saucelabs.com/open-source
-    * https://docs.travis-ci.com/user/sauce-connect/
-    * https://docs.travis-ci.com/user/browserstack/
-
 ## v0.0.7 A better renderer
 
 * Add altitude-based coloring
