@@ -3,12 +3,12 @@
 ## v0.0.7 A better renderer
 
 * `data.ts` : Replace `n` assignment with `i` assignment (`n = 3*i`)
-* Then extend gridWidth/gridHeight by 1
+* Then extend gridWidth/gridHeight by 1 and check to see if works
 * `grid.ts` : Update `getSurroundingSquares`, split off lookup into function `getNeighboringSquare(gridref: string, x: number, y: number)`
 * Add stitching between grid squares
     * When a square is downloaded, check the four adjacent are already loaded...
-    * If both exist, then stitch (left, right) or (down, up). Else skip
-    * If right or down is a null square, just extend the same values
+    * If both exist, then stitch (left -> right) and (down -> up). Else skip
+    * If right or up is a null square, just extend the same values
     * Else, take the first row/column from right or down, and copy it into left or up
 * Add TODO to ignore polygon if all three below sea-level?
 
