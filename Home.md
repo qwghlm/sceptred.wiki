@@ -3,6 +3,10 @@
 ## v0.0.7 A better renderer
 
 * Add stitching between grid squares
+    * When a square is downloaded, check the four adjacent are already loaded...
+    * If both exist, then stitch (left, right) or (up, down). Else skip
+    * If right or down is a null square, just extend the same values
+    * Else, take the first row/column from right or down, and copy it into left or up
 
 ## v0.0.8 Documented
 
@@ -13,9 +17,6 @@
 
 ## v0.0.9 Deployed in production
 
-* Double-check 12F status
-    * Better dependency management in Go
-    * Check logging is satisfactory (Stackdriver logging)
 * Analyze output JS code for bloat, unnecessary weight
 * Use nginx not Golang for webapp?
 * Deploy to a server as a demo on Google App Engine (as a custom Docker image)
@@ -29,9 +30,8 @@
 ## v0.0.11 Polish rough edges 
 
 * Better sea-handling - make allowance for land below sea-level
-* Misc small things
-    * Better sorting by distance on camera
-* Geolocation?
+* Better sorting by distance on camera
+* Geolocation
 
 ## v0.0.12 Get ready for the big-time
 
