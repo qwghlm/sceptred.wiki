@@ -1,14 +1,5 @@
 # Roadmap/Milestones
 
-## v0.0.7 A better renderer
-
-* Add stitching between grid squares
-    * When a square is downloaded, check the four adjacent are already loaded...
-    * If both exist, then stitch (left -> right) and (down -> up). Else skip
-    * If right or up is a null square, just extend the same values
-    * Else, take the first row/column from right or down, and copy it into left or up
-* Add TODO to ignore polygon if all three below sea-level?
-
 ## v0.0.8 Documented
 
 * Write README
