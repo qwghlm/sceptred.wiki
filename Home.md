@@ -1,14 +1,5 @@
 # Roadmap/Milestones
 
-## v0.0.8 Documented
-
-* Write README
-    * Architecture
-    * Installation
-    * List of integrations
-* Make sure code is fully documented
-    * also check out if Sublime has a good Go formatter?
-
 ## v0.0.9 Deployed in production
 
 * Analyze output JS code for bloat, unnecessary weight
