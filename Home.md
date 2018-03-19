@@ -14,13 +14,16 @@
     * Architecture
     * Installation
     * List of integrations
+* Make sure code is fully documented
+    * also check out if Sublime has a good Go formatter?
 
 ## v0.0.9 Deployed in production
 
 * Analyze output JS code for bloat, unnecessary weight
-* Use nginx not Golang for webapp?
+* Add gzipping https://echo.labstack.com/middleware/gzip
+* Add static headers
 * Deploy to a server as a demo on Google App Engine (as a custom Docker image)
-* Add test to fail if non-production code deployed
+* Add test to fail if non-production code deployed?
 
 ## v0.0.10 Fully progressive webapp
 
