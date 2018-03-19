@@ -3,7 +3,6 @@
 ## v0.0.7 A better renderer
 
 * Add stitching between grid squares
-* TODOs including class property privacy
 
 ## v0.0.8 Documented
 
