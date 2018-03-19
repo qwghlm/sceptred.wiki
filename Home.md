@@ -3,7 +3,7 @@
 ## v0.0.7 A better renderer
 
 * `data.ts` : Replace `n` assignment with `i` assignment (`n = 3*i`)
-* Then extend gridWidth/gridHeight by 1 and check to see if works
+* Then extend gridWidth/gridHeight by 1 and check to see if still works
 * `grid.ts` : Update `getSurroundingSquares`, split off lookup into function `getNeighboringSquare(gridref: string, x: number, y: number)`
 * Add stitching between grid squares
     * When a square is downloaded, check the four adjacent are already loaded...
