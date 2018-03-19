@@ -21,12 +21,14 @@
 
 * Analyze output JS code for bloat, unnecessary weight
 * Add gzipping https://echo.labstack.com/middleware/gzip
-* Add static headers
+* Add static headers (with custom Middleware? https://echo.labstack.com/cookbook/middleware)
+    * https://jakearchibald.com/2016/caching-best-practices/
+    * https://developers.google.com/web/fundamentals/performance/optimizing-content-efficiency/http-caching
 * Deploy to a server as a demo on Google App Engine (as a custom Docker image)
-* Add test to fail if non-production code deployed?
 
 ## v0.0.10 Fully progressive webapp
 
+* Assess with https://developers.google.com/speed/pagespeed/insights/
 * Assess with Lighthouse https://developers.google.com/web/progressive-web-apps/checklist
     * Get to full progressive: service workers?
 
