@@ -2,7 +2,7 @@
 
 ## v0.0.9 Deployed in production
 
-* Analyze output JS code for bloat, unnecessary weight
+* Fix build errors
 * Add gzipping https://echo.labstack.com/middleware/gzip
 * Add static headers (with custom Middleware? https://echo.labstack.com/cookbook/middleware)
     * https://jakearchibald.com/2016/caching-best-practices/
