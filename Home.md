@@ -2,8 +2,10 @@
 
 ## v0.0.9 Deployed in production
 
-* Fix build errors
-* Deploy to a server as a demo on Google App Engine (as a custom Docker image)
+* Deploy to a server on Google App Engine (as a custom Docker image)
+    * https://cloud.google.com/appengine/docs/flexible/custom-runtimes/quickstart
+    * https://cloud.google.com/appengine/docs/flexible/custom-runtimes/build
+    * possibly https://cloud.google.com/appengine/docs/flexible/custom-runtimes/configuring-your-app-with-app-yaml
 
 ## v0.0.10 Fully progressive webapp
 
