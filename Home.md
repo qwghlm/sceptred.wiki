@@ -7,6 +7,8 @@
     * https://cloud.google.com/appengine/docs/flexible/custom-runtimes/build
     * possibly https://cloud.google.com/appengine/docs/flexible/custom-runtimes/configuring-your-app-with-app-yaml
 
+* Add Health handler
+
 ## v0.0.10 Fully progressive webapp
 
 * Add gzipping https://echo.labstack.com/middleware/gzip
