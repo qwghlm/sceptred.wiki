@@ -1,14 +1,5 @@
 # Roadmap/Milestones
 
-## v0.0.9 Deployed in production
-
-* Deploy to a server on Google App Engine (as a custom Docker image)
-    * https://cloud.google.com/appengine/docs/flexible/custom-runtimes/quickstart
-    * https://cloud.google.com/appengine/docs/flexible/custom-runtimes/build
-    * possibly https://cloud.google.com/appengine/docs/flexible/custom-runtimes/configuring-your-app-with-app-yaml
-
-* Add Health handler
-
 ## v0.0.10 Fully progressive webapp
 
 * Add gzipping https://echo.labstack.com/middleware/gzip
