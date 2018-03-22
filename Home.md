@@ -19,6 +19,9 @@
 ## v0.0.13 Backend improvements
 
 * Better sea-handling - make allowance for land below sea-level
+    * https://github.com/jonas-p/go-shp
+    * https://github.com/golang/geo
+
 * Better instructions on building Docker container
 
 ## v0.0.14 Move Datastore
