@@ -1,13 +1,14 @@
 # Roadmap/Milestones
 
-## v0.0.10 Better performance
-
-* Better caching leverage
-
 ## v0.0.11 UI improvements
 
 * Geolocation + autocomplete
     * https://picturepan2.github.io/spectre/experimentals.html
+* Use the usual pan controls
+* Add instructions at bottom
+* Expand block below search
+* Check mobile sizing of form & button
+* Delete tiles that are off-view
 
 ## v0.0.12 Backend improvements
 
@@ -15,13 +16,12 @@
 
 ## v0.0.13 Move Datastore
 
-* Move datastore out of the app
+* Move datastore out of the app and into Google's backend
 
 ## v0.0.14 Fully Progressive Webapp
 
 * Assess with Lighthouse https://developers.google.com/web/progressive-web-apps/checklist
 * Get to full progressive: service workers?
-
 
 ## v0.0.15 Get ready for the big-time
 
