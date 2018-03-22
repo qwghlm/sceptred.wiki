@@ -13,6 +13,7 @@
 ## v0.0.12 Backend improvements
 
 * Better sea-handling - make allowance for land below sea-level
+* Better instructions on building Docker container
 
 ## v0.0.13 Move Datastore
 
