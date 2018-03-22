@@ -24,6 +24,8 @@
 ## v0.0.14 Move Datastore
 
 * Move datastore out of the app and into Google's backend
+    * https://cloud.google.com/datastore/docs/datastore-api-tutorial#datastore-add-entity-go
+    * https://cloud.google.com/docs/authentication/production
 
 ## v0.0.15 Fully Progressive Webapp
 
