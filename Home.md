@@ -1,6 +1,6 @@
 # Roadmap/Milestones
 
-## v0.0.11 UI improvements
+## v0.0.11 End to end testing
 
 * Get setup with Sauce etc.
 
