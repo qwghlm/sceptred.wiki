@@ -2,8 +2,6 @@
 
 ## v0.0.11 End to end testing
 
-* Get setup with Sauce etc.
-* Add source maps for production scripts
 * Fix bugs in Sentry
 
 ## v0.0.12 UI improvements
