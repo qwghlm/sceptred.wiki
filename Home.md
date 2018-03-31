@@ -9,7 +9,8 @@
 * Geolocation + autocomplete
     * https://picturepan2.github.io/spectre/experimentals.html
 * Use the usual pan controls
-* Add instructions at bottom
+    * Modify and fix bugs in trackballs.js
+    * Controls on mobile?
 * Expand block below search
 * Check mobile sizing of form & button
 * Delete tiles that are off-view
