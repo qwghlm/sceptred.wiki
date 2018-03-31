@@ -2,7 +2,7 @@
 
 ## v0.0.11 End to end testing
 
-* Fix bugs in Sentry
+* Download Android emulator and test bugs there
 
 ## v0.0.12 UI improvements
 
