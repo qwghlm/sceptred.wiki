@@ -1,14 +1,9 @@
 # Roadmap/Milestones
 
-## v0.0.11 End to end testing
-
-* Download Android emulator and test bugs there
-
 ## v0.0.12 UI improvements
 
-* Geolocation + autocomplete
-    * https://picturepan2.github.io/spectre/experimentals.html
 * Delete tiles that are off-view
+* Write tests for all the new code
 
 ## v0.0.13 Backend improvements
 
@@ -29,7 +24,12 @@
 * Assess with Lighthouse https://developers.google.com/web/progressive-web-apps/checklist
 * Get to full progressive: service workers?
 
-## v0.0.16 Get ready for the big-time
+## v0.0.16 End to end testing
+
+* Download Android emulator and test bugs there
+* A full Sauce run-through
+
+## v0.0.17 Get ready for the big-time
 
 * Setup custom domain & HTTPS cert
 * Audit every file, check everything is working fine, and every line of code is there for a reason
