@@ -11,7 +11,6 @@
 * Use the usual pan controls
     * Modify and fix bugs in trackballs.js
     * Controls on mobile?
-* Expand block below search
 * Check mobile sizing of form & button
 * Delete tiles that are off-view
 
