@@ -4,9 +4,6 @@
 
 * Fix type errors
 * Delete tiles that are off-view
-* Setup custom domain & HTTPS cert
-    * Update README with URL
-* Better instructions on building Docker container
 
 ## v0.0.13 Backend improvements
 
