@@ -2,7 +2,6 @@
 
 ## v0.0.12 Minimum Viable Product
 
-* Replace Modernizr with Three's own detector code
 * Write tests for all the new code
 * Fix typing errors
 * Delete tiles that are off-view
