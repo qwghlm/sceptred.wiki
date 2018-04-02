@@ -3,6 +3,7 @@
 ## v0.0.12 Minimum Viable Product
 
 * Fix type errors
+* Check mobile issues
 * Delete tiles that are off-view
 
 ## v0.0.13 Backend improvements
