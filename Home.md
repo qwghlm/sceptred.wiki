@@ -2,8 +2,7 @@
 
 ## v0.0.12 Minimum Viable Product
 
-* Write tests for all the new code
-* Fix typing errors
+* Fix type errors
 * Delete tiles that are off-view
 * Setup custom domain & HTTPS cert
     * Update README with URL
