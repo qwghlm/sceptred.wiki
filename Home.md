@@ -3,7 +3,8 @@
 ## v0.0.12 Minimum Viable Product
 
 * Fix type errors
-* Check mobile issues
+* Fix stitching bug
+* Check mobile UX
 * Delete tiles that are off-view
 
 ## v0.0.13 Backend improvements
@@ -20,8 +21,8 @@
 
 ## v0.0.15 Fully Progressive Webapp
 
-* Assess with Lighthouse https://developers.google.com/web/progressive-web-apps/checklist
-* Get to full progressive: service workers?
+* Re-assess with Lighthouse https://developers.google.com/web/progressive-web-apps/checklist
+* Get to fully progressive: service workers?
 
 ## v0.0.16 End to end testing
 
