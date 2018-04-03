@@ -2,9 +2,6 @@
 
 ## v0.0.12 Minimum Viable Product
 
-* Fix type errors
-* Fix stitching bug
-* Check mobile UX
 * Delete tiles that are off-view
 
 ## v0.0.13 Backend improvements
