@@ -1,9 +1,5 @@
 # Roadmap/Milestones
 
-## v0.0.12 Minimum Viable Product
-
-* Delete tiles that are off-view
-
 ## v0.0.13 Backend improvements
 
 * Better sea-handling - make allowance for land below sea-level
