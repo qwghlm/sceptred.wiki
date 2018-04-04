@@ -15,6 +15,7 @@
 ## v0.0.15 Frontend improvements
 
 * A better Loader that loads, caches and unloads tile data
+    * Measure with `performance.time`
 * Convert parsing of loaded tiles into a WebWorker
     * Remove Promise return in `navigateTo`
 * Redo the UI in Vue.js
