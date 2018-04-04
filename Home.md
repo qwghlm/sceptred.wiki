@@ -16,6 +16,7 @@
 
 * A better Loader that loads, caches and unloads tile data
 * Convert parsing of loaded tiles into a WebWorker
+    * Remove Promise return in `navigateTo`
 * Redo the UI in Vue.js
 * Adjust quality of tiles depending on distance from camera
 * Accessibility: add keys to autocomplete menu
