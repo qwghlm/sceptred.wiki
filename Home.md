@@ -14,10 +14,9 @@
 
 ## v0.0.15 Frontend improvements
 
-* A better Loader that loads, caches and unloads tile data
-    * Measure with `performance.time`
-* Redo the UI in Vue.js
+* Possible offload some parsing to WebWorkers
 * Adjust quality of tiles depending on distance from camera
+* Redo the UI in Vue.js
 * Accessibility: add keys to autocomplete menu
 * Possible full-screen mode?
 * Leaner CSS?
