@@ -18,6 +18,7 @@ Better sea-handling, make allowance for land below sea-level
 * Move datastore out of the app and into Google's backend
     * https://cloud.google.com/datastore/docs/datastore-api-tutorial#datastore-add-entity-go
     * https://cloud.google.com/datastore/docs/tools/datastore-emulator
+    * https://cloud.google.com/datastore/docs/export-import-entities
     * https://cloud.google.com/docs/authentication/production
 
 ## v0.0.15 Frontend improvements
