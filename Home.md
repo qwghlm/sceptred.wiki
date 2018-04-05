@@ -4,7 +4,7 @@
 
 Better sea-handling, make allowance for land below sea-level
 
-* Add conversion code from Grid Reference square to (eastings, northings)
+* Add conversion code from Grid Reference square to (eastings, northings) https://www.movable-type.co.uk/scripts/latlong-os-gridref.html
 * Calculate for each individual square
     * Performance enhancement: slice up grid into regions, divide & conquer?
 * Store as `"land":[[1,1,0,...]]` values in JSON
