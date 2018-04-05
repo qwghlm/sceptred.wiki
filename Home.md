@@ -16,7 +16,8 @@ Better sea-handling, make allowance for land below sea-level
 
 ## v0.0.14 Move Datastore
 
-* Move datastore out of the app and into Google's backend
+* Move datastore out of the app and into a NoSQL db e.g. Mongo?
+* Google's backend
     * https://cloud.google.com/datastore/docs/datastore-api-tutorial#datastore-add-entity-go
     * https://cloud.google.com/datastore/docs/tools/datastore-emulator
     * https://cloud.google.com/datastore/docs/export-import-entities
@@ -24,6 +25,7 @@ Better sea-handling, make allowance for land below sea-level
 
 ## v0.0.15 Frontend improvements
 
+* Switch Shift & Ctrl keys on controls
 * Possible offload some parsing to WebWorkers
 * Adjust quality of tiles depending on distance from camera
 * Redo the UI in Vue.js
