@@ -4,6 +4,7 @@
 
 Better sea-handling, make allowance for land below sea-level
 
+* Reorganise data folder
 * Add conversion code from Grid Reference square to (eastings, northings) https://www.movable-type.co.uk/scripts/latlong-os-gridref.html
 * Calculate for each individual square
     * Performance enhancement: slice up grid into regions, divide & conquer?
