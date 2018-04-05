@@ -2,9 +2,16 @@
 
 ## v0.0.13 Backend improvements
 
-* Better sea-handling - make allowance for land below sea-level
-    * https://github.com/jonas-p/go-shp
-    * https://github.com/golang/geo
+Better sea-handling, make allowance for land below sea-level
+
+* Add conversion code from Grid Reference square to (eastings, northings)
+* Calculate for each individual square
+    * Performance enhancement: slice up grid into regions, divide & conquer?
+* Store as `"land":[[1,1,0,...]]` values in JSON
+    * Performance enhancement: store as MessagePack?
+* Remove database for the moment, and serve static JSON files
+* Update land algorithm: remove additional sea tile. If `land[x][y] == 1`, colour is green. Else set height = 0 and colour = sea blue
+* Remove grouping to improve performance
 
 ## v0.0.14 Move Datastore
 
