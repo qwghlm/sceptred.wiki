@@ -2,15 +2,19 @@
 
 ## v0.0.14 Move Datastore
 
-* Move datastore out of the app and into a NoSQL db e.g. Mongo?
-* Google's backend
+* Move datastore from Mongo to Google Datastore? May have to be a total reinstall (but that's OK)
+    * https://cloud.google.com/datastore/docs/export-import-entities
     * https://cloud.google.com/datastore/docs/datastore-api-tutorial#datastore-add-entity-go
     * https://cloud.google.com/datastore/docs/tools/datastore-emulator
-    * https://cloud.google.com/datastore/docs/export-import-entities
     * https://cloud.google.com/docs/authentication/production
+
+### Sanity check
+
 * Update install.sh
-* Do a complete reinstall
+* Do a complete reinstall of the repo from scratch and see where that leads us
 * Add DB build to README
+* Build mocks for DB in tests
+
 ## v0.0.15 Frontend improvements
 
 * Performance is now sluggish! Can we improve?
