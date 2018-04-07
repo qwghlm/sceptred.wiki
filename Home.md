@@ -8,8 +8,9 @@
     * https://cloud.google.com/datastore/docs/tools/datastore-emulator
     * https://cloud.google.com/datastore/docs/export-import-entities
     * https://cloud.google.com/docs/authentication/production
+* Update install.sh
 * Do a complete reinstall
-
+* Add DB build to README
 ## v0.0.15 Frontend improvements
 
 * Performance is now sluggish! Can we improve?
