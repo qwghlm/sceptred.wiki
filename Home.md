@@ -1,9 +1,5 @@
 # Roadmap/Milestones
 
-## v0.0.13 Backend improvements
-
-* Performance enhancement: slice up grid into regions, divide & conquer?
-
 ## v0.0.14 Move Datastore
 
 * Move datastore out of the app and into a NoSQL db e.g. Mongo?
@@ -15,8 +11,10 @@
 
 ## v0.0.15 Frontend improvements
 
+* Performance is now sluggish! Can we improve?
+    * Cut down render workload, is request queue holding us up?
+    * Possible offload some parsing to WebWorkers
 * Switch Shift & Ctrl keys on controls
-* Possible offload some parsing to WebWorkers
 * Adjust quality of tiles depending on distance from camera
 * Redo the UI in Vue.js
 * Accessibility: add keys to autocomplete menu
