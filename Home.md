@@ -2,10 +2,7 @@
 
 ## v0.0.13 Backend improvements
 
-Better sea-handling, make allowance for land below sea-level
-
 * Performance enhancement: slice up grid into regions, divide & conquer?
-* Remove grouping to improve performance
 
 ## v0.0.14 Move Datastore
 
