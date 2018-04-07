@@ -4,14 +4,7 @@
 
 Better sea-handling, make allowance for land below sea-level
 
-* Reorganise data folder
-* Add conversion code from Grid Reference square to (eastings, northings) https://www.movable-type.co.uk/scripts/latlong-os-gridref.html
-* Calculate for each individual square
-    * Performance enhancement: slice up grid into regions, divide & conquer?
-* Store as `"land":[[1,1,0,...]]` values in JSON
-    * Performance enhancement: store as MessagePack?
-* Remove database for the moment, and serve static JSON files
-* Update land algorithm: remove additional sea tile. If `land[x][y] == 1`, colour is green. Else set height = 0 and colour = sea blue
+* Performance enhancement: slice up grid into regions, divide & conquer?
 * Remove grouping to improve performance
 
 ## v0.0.14 Move Datastore
