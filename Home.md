@@ -8,6 +8,7 @@
     * https://cloud.google.com/datastore/docs/tools/datastore-emulator
     * https://cloud.google.com/datastore/docs/export-import-entities
     * https://cloud.google.com/docs/authentication/production
+* Do a complete reinstall
 
 ## v0.0.15 Frontend improvements
 
