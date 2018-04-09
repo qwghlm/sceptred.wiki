@@ -1,30 +1,8 @@
 # Roadmap/Milestones
 
-## v0.0.14 Move Datastore
+## v0.0.14 Frontend improvements
 
-* Invert data matrix on server-side, and update corresponding code on client
-    * Delete entire collection
-    * https://docs.scipy.org/doc/numpy-dev/reference/generated/numpy.flipud.html#numpy.flipud
-    * Remove reversal of arrays in client
-    * Rebuild collection (small sample first) and check
-    * Tiny refactor of grid code, move to for loop and stepSize
-* Move datastore from Mongo to Google Datastore? May have to be a total reinstall (but that's OK)
-    * https://cloud.google.com/datastore/docs/datastore-api-tutorial
-    * https://cloud.google.com/datastore/docs/tools/datastore-emulator
-    * https://cloud.google.com/docs/authentication/production
-    * https://cloud.google.com/datastore/docs/export-import-entities
-* Create mocks and a server-side testing environment
-    * https://github.com/GoogleCloudPlatform/google-cloud-go/issues/409
-
-### Sanity check
-
-* Update/delete install.sh
-* Do a complete reinstall of the repo from scratch and see where that leads us
-* Add DB build to README
-* Build mocks for DB in tests
-
-## v0.0.15 Frontend improvements
-
+* Tiny refactor of grid code, move to for loop and stepSize
 * How to turn off Sentry in dev?
     * https://github.com/getsentry/raven-python/issues/538#issuecomment-66835959
     * Detect `SCEPTERED_ENV` and register both server and client side checks for production
@@ -49,6 +27,23 @@
     * https://github.com/picturepan2/spectre/blob/master/src/spectre.scss
 * Leaner JS?
     * Test again with JS size
+
+## v0.0.15 Move Datastore
+
+* Move datastore from Mongo to Google Datastore? May have to be a total reinstall (but that's OK)
+    * https://cloud.google.com/datastore/docs/datastore-api-tutorial
+    * https://cloud.google.com/datastore/docs/tools/datastore-emulator
+    * https://cloud.google.com/docs/authentication/production
+    * https://cloud.google.com/datastore/docs/export-import-entities
+* Create mocks and a server-side testing environment
+    * https://github.com/GoogleCloudPlatform/google-cloud-go/issues/409
+
+### Sanity check
+
+* Update/delete install.sh
+* Do a complete reinstall of the repo from scratch and see where that leads us
+* Add DB build to README
+* Build mocks for DB in tests
 
 ## v0.0.16 Fully Progressive Webapp
 
