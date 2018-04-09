@@ -2,6 +2,8 @@
 
 ## v0.0.14 Move Datastore
 
+* Invert data matrix on server-side, and update corresponding code on client
+    * Tiny refactor of grid code, move to for loop and stepSize
 * Move datastore from Mongo to Google Datastore? May have to be a total reinstall (but that's OK)
     * https://cloud.google.com/datastore/docs/export-import-entities
     * https://cloud.google.com/datastore/docs/datastore-api-tutorial#datastore-add-entity-go
@@ -19,6 +21,7 @@
 
 * How to turn off Sentry in dev?
     * https://github.com/getsentry/raven-python/issues/538#issuecomment-66835959
+    * Detect `SCEPTERED_ENV` and register both server and client side checks for production
 * Switch Shift & Ctrl keys on controls
 * Performance is now sluggish! Can we improve?
     * Cut down render workload, is request queue holding us up?
