@@ -31,6 +31,7 @@
 * Switch Shift & Ctrl keys on controls
 * Performance is now sluggish! Can we improve?
     * Cut down render workload, is request queue holding us up?
+    * Remove calls to `.push()` to speed up face build
     * Possible offload some parsing to WebWorkers
     * Adjust quality of tiles depending on distance from camera: https://threejs.org/docs/#api/objects/LOD
 * Redo the UI in Vue.js
