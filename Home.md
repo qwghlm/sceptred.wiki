@@ -1,22 +1,6 @@
 # Roadmap/Milestones
 
-## v0.0.14 Frontend improvements
-
-* Performance improvements?
-    * Possible offload some parsing to WebWorkers
-    * Merge flat areas of sea on land tiles?
-    * Adjust quality of tiles depending on distance from camera: https://threejs.org/docs/#api/objects/LOD
-* Redo the UI in Vue.js
-* Accessibility: add keys to autocomplete menu
-* Possible full-screen mode?
-    * https://stackoverflow.com/questions/10672101/how-to-make-three-js-fullscreen
-* Leaner CSS?
-    * https://picturepan2.github.io/spectre/getting-started.html#custom
-    * https://github.com/picturepan2/spectre/blob/master/src/spectre.scss
-* Leaner JS?
-    * Test again with JS size analysis
-
-## v0.0.15 Move Datastore
+## v0.0.14 Move Datastore
 
 * Move datastore from Mongo to Google Datastore? May have to be a total reinstall (but that's OK)
     * https://cloud.google.com/datastore/docs/datastore-api-tutorial
@@ -32,6 +16,22 @@
 * Do a complete reinstall of the repo from scratch and see where that leads us
 * Add DB build to README
 * Build mocks for DB in tests
+
+## v0.0.15 Frontend improvements
+
+* Performance improvements
+    * Offload parsing to WebWorkers
+    * Merge flat areas of sea on land tiles?
+    * Adjust quality of tiles depending on distance from camera: https://threejs.org/docs/#api/objects/LOD
+* Redo the UI in Vue.js
+* Accessibility: add keys to autocomplete menu
+* Possible full-screen mode?
+    * https://stackoverflow.com/questions/10672101/how-to-make-three-js-fullscreen
+* Leaner CSS?
+    * https://picturepan2.github.io/spectre/getting-started.html#custom
+    * https://github.com/picturepan2/spectre/blob/master/src/spectre.scss
+* Leaner JS?
+    * Test again with JS size analysis
 
 ## v0.0.16 Fully Progressive Webapp
 
