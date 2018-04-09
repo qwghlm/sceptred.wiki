@@ -2,9 +2,6 @@
 
 ## v0.0.14 Frontend improvements
 
-* How to turn off Sentry in dev?
-    * https://github.com/getsentry/raven-python/issues/538#issuecomment-66835959
-    * Detect `SCEPTERED_ENV` and register both server and client side checks for production
 * Switch Shift & Ctrl keys on controls
 * Performance is now sluggish! Can we improve?
     * Reduce render workload down to zero, do JS analysis of loading to see what is holding us up
