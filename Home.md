@@ -30,7 +30,9 @@
     * Detect `SCEPTERED_ENV` and register both server and client side checks for production
 * Switch Shift & Ctrl keys on controls
 * Performance is now sluggish! Can we improve?
-    * Cut down render workload, is request queue holding us up?
+    * Reduce render workload down to zero, do JS analysis of loading to see what is holding us up
+    * Set i*3 as permanent value
+    * Use `TypedArray.set()` value
     * Remove calls to `.push()` to speed up face build
     * Possible offload some parsing to WebWorkers
     * Smooth out flat areas of sea on land tiles
