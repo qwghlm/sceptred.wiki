@@ -33,6 +33,7 @@
     * Cut down render workload, is request queue holding us up?
     * Remove calls to `.push()` to speed up face build
     * Possible offload some parsing to WebWorkers
+    * Smooth out flat areas of sea on land tiles
     * Adjust quality of tiles depending on distance from camera: https://threejs.org/docs/#api/objects/LOD
 * Redo the UI in Vue.js
 * Accessibility: add keys to autocomplete menu
