@@ -9,14 +9,16 @@
     * Rebuild collection (small sample first) and check
     * Tiny refactor of grid code, move to for loop and stepSize
 * Move datastore from Mongo to Google Datastore? May have to be a total reinstall (but that's OK)
-    * https://cloud.google.com/datastore/docs/export-import-entities
-    * https://cloud.google.com/datastore/docs/datastore-api-tutorial#datastore-add-entity-go
+    * https://cloud.google.com/datastore/docs/datastore-api-tutorial
     * https://cloud.google.com/datastore/docs/tools/datastore-emulator
     * https://cloud.google.com/docs/authentication/production
+    * https://cloud.google.com/datastore/docs/export-import-entities
+* Create mocks and a server-side testing environment
+    * https://github.com/GoogleCloudPlatform/google-cloud-go/issues/409
 
 ### Sanity check
 
-* Update install.sh
+* Update/delete install.sh
 * Do a complete reinstall of the repo from scratch and see where that leads us
 * Add DB build to README
 * Build mocks for DB in tests
