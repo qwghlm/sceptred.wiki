@@ -40,6 +40,8 @@
 * Leaner CSS?
     * https://picturepan2.github.io/spectre/getting-started.html#custom
     * https://github.com/picturepan2/spectre/blob/master/src/spectre.scss
+* Leaner JS?
+    * Test again with JS size
 
 ## v0.0.16 Fully Progressive Webapp
 
