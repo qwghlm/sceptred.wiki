@@ -2,6 +2,8 @@
 
 ## v0.0.14 Frontend improvements
 
+* Precalculate mesh extensions
+* A single mesh on screen?
 * Performance is now sluggish! Can we improve?
     * Reduce render workload down to zero, do JS analysis of loading to see what is holding us up
     * Possible offload some parsing to WebWorkers
