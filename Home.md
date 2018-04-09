@@ -2,7 +2,6 @@
 
 ## v0.0.14 Frontend improvements
 
-* Switch Shift & Ctrl keys on controls
 * Performance is now sluggish! Can we improve?
     * Reduce render workload down to zero, do JS analysis of loading to see what is holding us up
     * Possible offload some parsing to WebWorkers
