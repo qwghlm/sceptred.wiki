@@ -12,7 +12,7 @@
 
 ### Sanity check
 
-* Update/delete install.sh
+* Update/delete `install.sh`
 * Do a complete reinstall of the repo from scratch and see where that leads us
 * Add DB build to README
 * Build mocks for DB in tests
@@ -22,11 +22,10 @@
 * Performance improvements
     * Offload parsing to WebWorkers
     * Merge flat areas of sea on land tiles?
-    * Adjust quality of tiles depending on distance from camera: https://threejs.org/docs/#api/objects/LOD
+    * Adjust quality of tiles depending on distance from camera? https://threejs.org/docs/#api/objects/LOD
 * Redo the UI in Vue.js
-* Accessibility: add keys to autocomplete menu
-* Possible full-screen mode?
-    * https://stackoverflow.com/questions/10672101/how-to-make-three-js-fullscreen
+    * Accessibility: add keys to autocomplete menu
+    * Possible full-screen mode? https://stackoverflow.com/questions/10672101/how-to-make-three-js-fullscreen
 * Leaner CSS?
     * https://picturepan2.github.io/spectre/getting-started.html#custom
     * https://github.com/picturepan2/spectre/blob/master/src/spectre.scss
@@ -36,8 +35,15 @@
 ## v0.0.16 Fully Progressive Webapp
 
 * Re-assess with Lighthouse https://developers.google.com/web/progressive-web-apps/checklist
-* Get to fully progressive: service workers?
-    * https://medium.com/@firt/progressive-web-apps-on-ios-are-here-d00430dee3a7
+* Get to fully progressive
+    * Service workers to cache API responses?
+        * https://medium.com/@firt/progressive-web-apps-on-ios-are-here-d00430dee3a7
+    * HTTP redirect to HTTPS on prod
+    * Add a webapp manifest
+        * Manifest's short_name will (not) be truncated when displayed on homescreen
+    * Custom brand screen?
+    * Address bar
+    * `<noscript>` content?
 
 ## v0.0.17 End to end testing
 
