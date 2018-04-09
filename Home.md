@@ -2,12 +2,9 @@
 
 ## v0.0.14 Frontend improvements
 
-* Precalculate mesh extensions
-* A single mesh on screen?
-* Performance is now sluggish! Can we improve?
-    * Reduce render workload down to zero, do JS analysis of loading to see what is holding us up
+* Performance improvements?
     * Possible offload some parsing to WebWorkers
-    * Merge flat areas of sea on land tiles
+    * Merge flat areas of sea on land tiles?
     * Adjust quality of tiles depending on distance from camera: https://threejs.org/docs/#api/objects/LOD
 * Redo the UI in Vue.js
 * Accessibility: add keys to autocomplete menu
@@ -17,7 +14,7 @@
     * https://picturepan2.github.io/spectre/getting-started.html#custom
     * https://github.com/picturepan2/spectre/blob/master/src/spectre.scss
 * Leaner JS?
-    * Test again with JS size
+    * Test again with JS size analysis
 
 ## v0.0.15 Move Datastore
 
