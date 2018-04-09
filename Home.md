@@ -2,19 +2,12 @@
 
 ## v0.0.14 Frontend improvements
 
-* Tiny refactor of grid code, move to for loop and stepSize
 * How to turn off Sentry in dev?
     * https://github.com/getsentry/raven-python/issues/538#issuecomment-66835959
     * Detect `SCEPTERED_ENV` and register both server and client side checks for production
 * Switch Shift & Ctrl keys on controls
 * Performance is now sluggish! Can we improve?
     * Reduce render workload down to zero, do JS analysis of loading to see what is holding us up
-    * In `vertices` build:
-        * Set `I*3` as permanent value to reduce calls (unlikely to do much)
-        * Use `TypedArray.set()` value to copy directly
-    * In `faces` build:
-        * Pre-set faces size, remove calls to `.push()` to speed up face build
-        * Use a Uint16Array?
     * Possible offload some parsing to WebWorkers
     * Merge flat areas of sea on land tiles
     * Adjust quality of tiles depending on distance from camera: https://threejs.org/docs/#api/objects/LOD
