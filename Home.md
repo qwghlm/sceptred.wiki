@@ -31,9 +31,12 @@
 * Switch Shift & Ctrl keys on controls
 * Performance is now sluggish! Can we improve?
     * Reduce render workload down to zero, do JS analysis of loading to see what is holding us up
-    * Set i*3 as permanent value
-    * Use `TypedArray.set()` value
-    * Remove calls to `.push()` to speed up face build
+    * In `vertices` build:
+        * Set `I*3` as permanent value to reduce calls (unlikely to do much)
+        * Use `TypedArray.set()` value to copy directly
+    * In `faces` build:
+        * Pre-set faces size, remove calls to `.push()` to speed up face build
+        * Use a Uint16Array?
     * Possible offload some parsing to WebWorkers
     * Smooth out flat areas of sea on land tiles
     * Adjust quality of tiles depending on distance from camera: https://threejs.org/docs/#api/objects/LOD
