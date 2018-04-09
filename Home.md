@@ -3,6 +3,8 @@
 ## v0.0.14 Move Datastore
 
 * Invert data matrix on server-side, and update corresponding code on client
+    * https://docs.scipy.org/doc/numpy-dev/reference/generated/numpy.flipud.html#numpy.flipud
+    * Remove reversal of arrays
     * Tiny refactor of grid code, move to for loop and stepSize
 * Move datastore from Mongo to Google Datastore? May have to be a total reinstall (but that's OK)
     * https://cloud.google.com/datastore/docs/export-import-entities
