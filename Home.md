@@ -44,5 +44,6 @@
 
 ## v0.0.18 Get ready for the big-time
 
+* Lint everything!
 * Audit every file, check everything is working fine, and every line of code is there for a reason
 * Move to a alpha-release (0.1.0-alpha)
