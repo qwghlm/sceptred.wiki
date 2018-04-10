@@ -19,8 +19,10 @@
 
 ## v0.0.15 Frontend improvements
 
-* Performance improvements
+* Definite improvements
+    * Move colour function to library, rather than reinstantiating for each tile
     * Offload parsing to WebWorkers
+* Possible improvements
     * Merge flat areas of sea on land tiles?
     * Adjust quality of tiles depending on distance from camera? https://threejs.org/docs/#api/objects/LOD
 * Redo the UI in Vue.js
