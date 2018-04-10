@@ -3,9 +3,6 @@
 ## v0.0.14 Move Datastore
 
 * Get rid of `land` and replace sea with `""` empty string 
-* Move Python script to `/terrain`
-    * Move out libraries to a separate file? Run some assertions...
-    * Add a simple file cache?
 * Move datastore from Mongo to Google Datastore? May have to be a total reinstall (but that's OK)
     * https://cloud.google.com/datastore/docs/datastore-api-tutorial
     * https://cloud.google.com/datastore/docs/tools/datastore-emulator
