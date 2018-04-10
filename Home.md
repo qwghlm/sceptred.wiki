@@ -41,6 +41,7 @@
     * Service workers to cache API responses?
         * https://michalzalecki.com/progressive-web-apps-with-webpack/
         * https://developers.google.com/web/fundamentals/primers/service-workers/
+        * https://developer.mozilla.org/en-US/docs/Web/API/Service_Worker_API/Using_Service_Workers
     * HTTP redirect to HTTPS on prod
     * Add a webapp manifest
         * Manifest's short_name will (not) be truncated when displayed on homescreen
