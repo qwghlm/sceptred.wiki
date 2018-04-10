@@ -39,10 +39,12 @@
 * Re-assess with Lighthouse https://developers.google.com/web/progressive-web-apps/checklist
 * Get to fully progressive
     * Service workers to cache API responses?
-        * https://medium.com/@firt/progressive-web-apps-on-ios-are-here-d00430dee3a7
+        * https://michalzalecki.com/progressive-web-apps-with-webpack/
+        * https://developers.google.com/web/fundamentals/primers/service-workers/
     * HTTP redirect to HTTPS on prod
     * Add a webapp manifest
         * Manifest's short_name will (not) be truncated when displayed on homescreen
+        * https://medium.com/@firt/progressive-web-apps-on-ios-are-here-d00430dee3a7
     * Custom brand screen?
     * Address bar
     * `<noscript>` content?
