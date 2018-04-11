@@ -2,10 +2,11 @@
 
 ## v0.0.14 Move Datastore
 
+* Double-check how empty strings are stored in MongoDB, try again
 * Move datastore from Mongo to Google Datastore? May have to be a total reinstall (but that's OK)
     * https://cloud.google.com/datastore/docs/datastore-api-tutorial
-    * https://cloud.google.com/datastore/docs/tools/datastore-emulator
     * https://cloud.google.com/docs/authentication/production
+    * https://cloud.google.com/datastore/docs/tools/datastore-emulator
     * https://cloud.google.com/datastore/docs/export-import-entities
 * Create mocks and a server-side testing environment
     * https://github.com/GoogleCloudPlatform/google-cloud-go/issues/409
