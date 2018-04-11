@@ -33,6 +33,9 @@
     * https://github.com/picturepan2/spectre/blob/master/src/spectre.scss
 * Leaner JS?
     * Test again with JS size analysis
+* Webapp tweaks
+    * Add CORS https://echo.labstack.com/middleware/cors
+    * Fix double `vary: Accept-Encoding` header
 
 ## v0.0.16 Fully Progressive Webapp
 
