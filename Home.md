@@ -23,36 +23,37 @@
 * Definite improvements
     * Move colour function to library, rather than reinstantiating for each tile
     * Offload parsing to WebWorkers
-* Possible improvements
     * Adjust quality of tiles depending on distance from camera? https://threejs.org/docs/#api/objects/LOD
-    * Blur coastline?
+
 * Redo the UI in Vue.js
     * Accessibility: add keys to autocomplete menu
     * Possible full-screen mode? https://stackoverflow.com/questions/10672101/how-to-make-three-js-fullscreen
+
 * Leaner CSS?
     * https://picturepan2.github.io/spectre/getting-started.html#custom
     * https://github.com/picturepan2/spectre/blob/master/src/spectre.scss
+
 * Leaner JS?
     * Test again with JS size analysis
+
 * Webapp tweaks
     * Add CORS https://echo.labstack.com/middleware/cors
-    * Fix double `vary: Accept-Encoding` header
+    * HTTP redirect to HTTPS on prod https://stackoverflow.com/questions/33878825/how-to-permanently-redirect-http-and-www-urls-to-https-on-google-app-engi
 
 ## v0.0.16 Fully Progressive Webapp
 
-* Re-assess with Lighthouse https://developers.google.com/web/progressive-web-apps/checklist
 * Get to fully progressive
     * Service workers to cache API responses?
         * https://michalzalecki.com/progressive-web-apps-with-webpack/
         * https://developers.google.com/web/fundamentals/primers/service-workers/
         * https://developer.mozilla.org/en-US/docs/Web/API/Service_Worker_API/Using_Service_Workers
-    * HTTP redirect to HTTPS on prod
     * Add a webapp manifest
         * Manifest's short_name will (not) be truncated when displayed on homescreen
         * https://medium.com/@firt/progressive-web-apps-on-ios-are-here-d00430dee3a7
     * Custom brand screen?
     * Address bar
     * `<noscript>` content?
+* Re-assess with Lighthouse https://developers.google.com/web/progressive-web-apps/checklist
 
 ## v0.0.17 End to end testing
 
