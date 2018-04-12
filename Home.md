@@ -25,7 +25,7 @@
     * Offload parsing to WebWorkers
     * Adjust quality of tiles depending on distance from camera? https://threejs.org/docs/#api/objects/LOD
 
-* Redo the UI in Vue.js
+* UI fixes
     * Accessibility: add keys to autocomplete menu
     * Possible full-screen mode? https://stackoverflow.com/questions/10672101/how-to-make-three-js-fullscreen
 
