@@ -41,9 +41,9 @@
     * Add CORS https://echo.labstack.com/middleware/cors
     * HTTP redirect to HTTPS on prod https://stackoverflow.com/questions/33878825/how-to-permanently-redirect-http-and-www-urls-to-https-on-google-app-engi
 
-* Lint everything!
+* Lint/format everything!
     * `eslint` for Typescript
-    * `go lint` for Go
+    * `go lint`/`go fmt` for Go
     * `black` for Python
 
 ## v0.0.16 Fully Progressive Webapp
