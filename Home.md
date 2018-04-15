@@ -3,6 +3,9 @@
 ## v0.0.14 Better Datastore
 
 * Create a MongoDB instance on Google App Engine
+    * https://console.cloud.google.com/launcher/config/bitnami-launchpad/mongodb
+    * https://docs.bitnami.com/google/infrastructure/mongodb/#how-to-connect-to-the-mongodb-database
+* Export a dump & upload it https://docs.mongodb.com/manual/reference/program/mongoexport/
 * Update production settings to connect to it
 * Add DB build & instructions to README
 
