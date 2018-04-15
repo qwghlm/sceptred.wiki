@@ -4,8 +4,6 @@
 
 * Create a MongoDB instance on Google App Engine
 * Update production settings to connect to it
-
-* Do a complete reinstall of the repo from scratch and see where that leads us
 * Add DB build & instructions to README
 
 ## v0.0.15 Frontend improvements
