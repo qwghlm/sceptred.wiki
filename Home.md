@@ -19,10 +19,6 @@
     * Accessibility: add keys to autocomplete menu
     * Possible full-screen mode? https://stackoverflow.com/questions/10672101/how-to-make-three-js-fullscreen
 
-* Leaner CSS?
-    * https://picturepan2.github.io/spectre/getting-started.html#custom
-    * https://github.com/picturepan2/spectre/blob/master/src/spectre.scss
-
 * Leaner JS?
     * Test again with JS size analysis
 
