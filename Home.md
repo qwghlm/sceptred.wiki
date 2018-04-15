@@ -2,15 +2,12 @@
 
 ## v0.0.14 Move Datastore
 
+* Build mocks for DB in tests
+
 * Create a MongoDB instance on Google App Engine
 * Update settings to connect to it
-
-### Sanity check
-
-* Update/delete `install.sh`
 * Do a complete reinstall of the repo from scratch and see where that leads us
 * Add DB build to README
-* Build mocks for DB in tests
 
 ## v0.0.15 Frontend improvements
 
