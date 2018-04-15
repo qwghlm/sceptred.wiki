@@ -2,10 +2,8 @@
 
 ## v0.0.14 Move Datastore
 
-* Exportable backup?
-    * https://cloud.google.com/datastore/docs/export-import-entities
-* Create mocks and a server-side testing environment
-    * https://github.com/GoogleCloudPlatform/google-cloud-go/issues/409
+* Create a MongoDB instance on Google App Engine
+* Update settings to connect to it
 
 ### Sanity check
 
