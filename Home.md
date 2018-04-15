@@ -12,12 +12,10 @@
 ## v0.0.15 Frontend improvements
 
 * Definite improvements
-    * Move colour function to library, rather than reinstantiating for each tile
     * Offload parsing to WebWorkers
     * Adjust quality of tiles depending on distance from camera? https://threejs.org/docs/#api/objects/LOD
 
 * UI fixes
-    * Split out form elements from main app
     * Accessibility: add keys to autocomplete menu
     * Possible full-screen mode? https://stackoverflow.com/questions/10672101/how-to-make-three-js-fullscreen
 
