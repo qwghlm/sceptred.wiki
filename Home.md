@@ -7,7 +7,7 @@
     * https://docs.bitnami.com/google/infrastructure/mongodb/#how-to-connect-to-the-mongodb-database
 * Export a dump & upload it https://docs.mongodb.com/manual/reference/program/mongoexport/
 * Update production settings to connect to it
-* Add DB build & instructions to README
+* Upload DB export (gzipped) to S3, and add further instructions to README
 
 ## v0.0.15 Frontend improvements
 
