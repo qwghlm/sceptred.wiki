@@ -10,17 +10,13 @@
 * Upload DB export (gzipped) to S3, and add further instructions to README
 
 ## v0.0.15 Frontend improvements
-
 * Definite improvements
     * Offload parsing to WebWorkers
     * Adjust quality of tiles depending on distance from camera? https://threejs.org/docs/#api/objects/LOD
 
 * UI fixes
     * Possible full-screen mode? https://stackoverflow.com/questions/10672101/how-to-make-three-js-fullscreen
-
-* Leaner JS?
-    * Test again with JS size analysis
-
+    * Mouse and other tweaks to drop-down keys
 * Webapp tweaks
     * Add CORS https://echo.labstack.com/middleware/cors
     * HTTP redirect to HTTPS on prod https://stackoverflow.com/questions/33878825/how-to-permanently-redirect-http-and-www-urls-to-https-on-google-app-engi
