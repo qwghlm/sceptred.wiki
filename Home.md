@@ -1,11 +1,5 @@
 # Roadmap/Milestones
 
-## v0.0.14 Better Datastore
-
-* Expose port on Compute Instance, connect to it on App Engine Instance
-* Update production settings to connect to it
-* Upload DB export (gzipped) to S3, and add further instructions to README
-
 ## v0.0.15 Frontend improvements
 * Definite improvements
     * Offload parsing to WebWorkers
