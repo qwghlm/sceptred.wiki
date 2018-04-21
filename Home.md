@@ -42,6 +42,7 @@
     * `eslint` for Typescript
     * `go lint`/`go fmt` for Go
     * `black` for Python
+* Improve Go coverage
 
 ## v0.0.19 Get ready for the big-time
 
