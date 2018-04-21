@@ -11,10 +11,6 @@
 * Webapp tweaks
     * Add CORS https://echo.labstack.com/middleware/cors
     * HTTP redirect to HTTPS on prod https://stackoverflow.com/questions/33878825/how-to-permanently-redirect-http-and-www-urls-to-https-on-google-app-engi
-* Lint/format everything!
-    * `eslint` for Typescript
-    * `go lint`/`go fmt` for Go
-    * `black` for Python
 
 ## v0.0.16 Frontend improvements
 
@@ -42,9 +38,12 @@
 
 * A full Sauce run-through
 * Add source maps for Sentry
+* Lint/format everything!
+    * `eslint` for Typescript
+    * `go lint`/`go fmt` for Go
+    * `black` for Python
 
 ## v0.0.19 Get ready for the big-time
 
-* Lint everything!
 * Audit every file, check everything is working fine, and every line of code is there for a reason
 * Move to a alpha-release (0.1.0-alpha)
