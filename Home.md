@@ -1,23 +1,29 @@
 # Roadmap/Milestones
 
 ## v0.0.15 Frontend improvements
-* Definite improvements
-    * Offload parsing to WebWorkers
-    * Adjust quality of tiles depending on distance from camera? https://threejs.org/docs/#api/objects/LOD
 
+* Fix `meta` bug
+* Offload parsing to WebWorkers
+* Adjust quality of tiles depending on distance from camera? https://threejs.org/docs/#api/objects/LOD
 * UI fixes
     * Possible full-screen mode? https://stackoverflow.com/questions/10672101/how-to-make-three-js-fullscreen
-    * Mouse and other tweaks to drop-down keys
+    * Mouseover and other tweaks to drop-down keys
 * Webapp tweaks
     * Add CORS https://echo.labstack.com/middleware/cors
     * HTTP redirect to HTTPS on prod https://stackoverflow.com/questions/33878825/how-to-permanently-redirect-http-and-www-urls-to-https-on-google-app-engi
-
 * Lint/format everything!
     * `eslint` for Typescript
     * `go lint`/`go fmt` for Go
     * `black` for Python
 
-## v0.0.16 Fully Progressive Webapp
+## v0.0.16 Frontend improvements
+
+* Add integration with Google secrets storage https://cloud.google.com/kms/docs/store-secrets
+* Move non-secret config into env:
+    * Google Maps API keys
+    * Raven/Sentry API keys
+
+## v0.0.17 Fully Progressive Webapp
 
 * Get to fully progressive
     * Service workers to cache API responses?
@@ -32,11 +38,12 @@
     * `<noscript>` content?
 * Re-assess with Lighthouse https://developers.google.com/web/progressive-web-apps/checklist
 
-## v0.0.17 End to end testing
+## v0.0.18 End to end testing
 
 * A full Sauce run-through
+* Add source maps for Sentry
 
-## v0.0.18 Get ready for the big-time
+## v0.0.19 Get ready for the big-time
 
 * Lint everything!
 * Audit every file, check everything is working fine, and every line of code is there for a reason
