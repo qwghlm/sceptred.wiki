@@ -34,7 +34,11 @@
     * `<noscript>` content?
 * Re-assess with Lighthouse https://developers.google.com/web/progressive-web-apps/checklist
 
-## v0.0.18 End to end testing
+## v0.0.18 Performance
+
+* Add memcache memory for data
+
+## v0.0.19 End to end testing
 
 * A full Sauce run-through
 * Add source maps for Sentry
@@ -44,7 +48,7 @@
     * `black` for Python
 * Improve Go coverage
 
-## v0.0.19 Get ready for the big-time
+## v0.0.20 Get ready for the big-time
 
 * Audit every file, check everything is working fine, and every line of code is there for a reason
 * Move to a alpha-release (0.1.0-alpha)
