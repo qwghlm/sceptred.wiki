@@ -10,7 +10,7 @@
     * Mouseover and other tweaks to drop-down keys
 * Webapp tweaks
     * Add CORS https://echo.labstack.com/middleware/cors
-    * HTTP redirect to HTTPS on prod https://stackoverflow.com/questions/33878825/how-to-permanently-redirect-http-and-www-urls-to-https-on-google-app-engi
+    * HTTP redirect to HTTPS on prod https://www.owasp.org/index.php/HTTP_Strict_Transport_Security_Cheat_Sheet
 
 ## v0.0.16 Frontend improvements
 
