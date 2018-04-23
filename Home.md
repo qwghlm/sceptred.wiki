@@ -6,7 +6,9 @@
 * Offload parsing to WebWorkers
 * Adjust quality of tiles depending on distance from camera? https://threejs.org/docs/#api/objects/LOD
 * UI fixes
-    * Possible full-screen mode? https://stackoverflow.com/questions/10672101/how-to-make-three-js-fullscreen
+    * Possible full-screen mode?
+        * https://stackoverflow.com/questions/10672101/how-to-make-three-js-fullscreen
+        * https://stackoverflow.com/questions/7130397/how-do-i-make-a-div-full-screen
     * Mouseover and other tweaks to drop-down keys
 * Webapp tweaks
     * Add CORS https://echo.labstack.com/middleware/cors
