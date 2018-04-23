@@ -1,14 +1,9 @@
 # Roadmap/Milestones
 
-## v0.0.15 Frontend improvements
-
-* Fix `meta` bug
-* Offload parsing to WebWorkers
-    * https://github.com/webpack-contrib/worker-loader
-* Adjust quality of tiles depending on distance from camera? https://threejs.org/docs/#api/objects/LOD
-
 ## v0.0.16 Fully Progressive Webapp
 
+* Offload parsing to WebWorkers
+    * https://github.com/webpack-contrib/worker-loader
 * Get to fully progressive
     * Service workers to cache API responses?
         * https://michalzalecki.com/progressive-web-apps-with-webpack/
