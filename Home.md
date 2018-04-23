@@ -8,9 +8,6 @@
 * Adjust quality of tiles depending on distance from camera? https://threejs.org/docs/#api/objects/LOD
 * UI fixes
     * Mouseover and other tweaks to drop-down keys
-* Webapp tweaks
-    * Add CORS https://echo.labstack.com/middleware/cors
-    * HTTP redirect to HTTPS on prod https://www.owasp.org/index.php/HTTP_Strict_Transport_Security_Cheat_Sheet
 
 ## v0.0.16 Fully Progressive Webapp
 
