@@ -46,6 +46,7 @@
     * https://semaphoreci.com/community/tutorials/how-to-perform-integration-testing-on-go-applications-with-docker
     * https://medium.com/rv-data/go-database-integration-testing-with-docker-cb145b5f942c
     * https://hharnisc.github.io/2016/06/19/integration-testing-with-docker-compose.html
+    * https://github.com/ory/dockertest
 * A full Sauce run-through
 * Add source maps for Sentry
 * Lint/format everything!
