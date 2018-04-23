@@ -40,6 +40,8 @@
 ## v0.0.18 Performance
 
 * Add memcache memory for data
+    * https://cloud.google.com/appengine/docs/standard/python/memcache/
+    * https://github.com/bradfitz/gomemcache
 
 ## v0.0.19 End to end testing & linting
 
