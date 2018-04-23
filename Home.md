@@ -6,8 +6,6 @@
 * Offload parsing to WebWorkers
     * https://github.com/webpack-contrib/worker-loader
 * Adjust quality of tiles depending on distance from camera? https://threejs.org/docs/#api/objects/LOD
-* UI fixes
-    * Mouseover and other tweaks to drop-down keys
 
 ## v0.0.16 Fully Progressive Webapp
 
