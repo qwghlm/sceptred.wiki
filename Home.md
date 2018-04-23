@@ -9,12 +9,10 @@
         * https://michalzalecki.com/progressive-web-apps-with-webpack/
         * https://developers.google.com/web/fundamentals/primers/service-workers/
         * https://developer.mozilla.org/en-US/docs/Web/API/Service_Worker_API/Using_Service_Workers
-    * Add a webapp manifest
-        * Manifest's short_name will (not) be truncated when displayed on homescreen
-        * https://medium.com/@firt/progressive-web-apps-on-ios-are-here-d00430dee3a7
     * Custom brand screen?
     * Address bar
-    * `<noscript>` content?
+    * Build out icons
+    * Check on an actual Android emulator?
 * Re-assess with Lighthouse https://developers.google.com/web/progressive-web-apps/checklist
 
 ## v0.0.17 Better secret management
