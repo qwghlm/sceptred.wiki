@@ -11,6 +11,7 @@
         * https://developer.mozilla.org/en-US/docs/Web/API/Service_Worker_API/Using_Service_Workers
     * Custom brand screen?
     * Address bar
+    * Fix SVG crappiness
     * Build out icons
     * Check on an actual Android emulator?
 * Re-assess with Lighthouse https://developers.google.com/web/progressive-web-apps/checklist
