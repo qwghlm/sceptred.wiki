@@ -14,14 +14,7 @@
     * Add CORS https://echo.labstack.com/middleware/cors
     * HTTP redirect to HTTPS on prod https://www.owasp.org/index.php/HTTP_Strict_Transport_Security_Cheat_Sheet
 
-## v0.0.16 Frontend improvements
-
-* Add integration with Google secrets storage https://cloud.google.com/kms/docs/store-secrets
-* Move non-secret config into env:
-    * Google Maps API keys
-    * Raven/Sentry API keys
-
-## v0.0.17 Fully Progressive Webapp
+## v0.0.16 Fully Progressive Webapp
 
 * Get to fully progressive
     * Service workers to cache API responses?
@@ -35,6 +28,13 @@
     * Address bar
     * `<noscript>` content?
 * Re-assess with Lighthouse https://developers.google.com/web/progressive-web-apps/checklist
+
+## v0.0.17 Better secret management
+
+* Add integration with Google secrets storage https://cloud.google.com/kms/docs/store-secrets
+* Move non-secret config into env:
+    * Google Maps API keys
+    * Raven/Sentry API keys
 
 ## v0.0.18 Performance
 
