@@ -49,6 +49,9 @@
     * `go lint`/`go fmt` for Go
     * `black` for Python
 * Improve Go coverage
+   * Mock a failure for JSON parsing
+   * Mock a database access failure
+   * Turn on `PRODUCTION` for tests?
 
 ## v0.0.20 Get ready for the big-time
 
