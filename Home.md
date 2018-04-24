@@ -2,19 +2,16 @@
 
 ## v0.0.16 Fully Progressive Webapp
 
-* Offload parsing to WebWorkers
-    * https://github.com/webpack-contrib/worker-loader
 * Get to fully progressive
     * Service workers to cache API responses?
         * https://michalzalecki.com/progressive-web-apps-with-webpack/
         * https://developers.google.com/web/fundamentals/primers/service-workers/
         * https://developer.mozilla.org/en-US/docs/Web/API/Service_Worker_API/Using_Service_Workers
-    * Custom brand screen?
-    * Address bar
     * Fix SVG crappiness
     * Build out icons
     * Check on an actual Android emulator?
 * Re-assess with Lighthouse https://developers.google.com/web/progressive-web-apps/checklist
+* Custom brand screen?
 
 ## v0.0.17 Better secret management
 
@@ -23,8 +20,12 @@
     * Google Maps API keys
     * Raven/Sentry API keys
 
-## v0.0.18 Performance
+## v0.0.18 Performance & misc bugfixes
 
+* Offload parsing to WebWorkers
+    * https://github.com/webpack-contrib/worker-loader
+* HSTS header not working over HTTP
+* CORS header not working either
 * Add memcache memory for data
     * https://cloud.google.com/appengine/docs/standard/python/memcache/
     * https://github.com/bradfitz/gomemcache
