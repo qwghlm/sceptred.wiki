@@ -33,8 +33,11 @@
 
 ## v0.0.19 End to end testing & linting
 
-* Write TS client-side tests
-* Better tests on server side (enable production to get coverage up?)
+* Improve client-side test coverage
+* Improve Go coverage
+   * Mock a failure for JSON parsing
+   * Mock a database access failure
+   * Turn on `PRODUCTION` for tests?
 * Add specific integration tests?
     * https://semaphoreci.com/community/tutorials/how-to-perform-integration-testing-on-go-applications-with-docker
     * https://medium.com/rv-data/go-database-integration-testing-with-docker-cb145b5f942c
@@ -47,10 +50,6 @@
     * `eslint` for Typescript
     * `go lint`/`go fmt` for Go
     * `black` for Python
-* Improve Go coverage
-   * Mock a failure for JSON parsing
-   * Mock a database access failure
-   * Turn on `PRODUCTION` for tests?
 
 ## v0.0.20 Get ready for the big-time
 
