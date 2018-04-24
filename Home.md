@@ -32,6 +32,8 @@
 
 ## v0.0.19 End to end testing & linting
 
+* Write TS client-side tests
+* Better tests on server side (enable production to get coverage up?)
 * Add specific integration tests?
     * https://semaphoreci.com/community/tutorials/how-to-perform-integration-testing-on-go-applications-with-docker
     * https://medium.com/rv-data/go-database-integration-testing-with-docker-cb145b5f942c
