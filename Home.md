@@ -7,12 +7,9 @@
         * https://michalzalecki.com/progressive-web-apps-with-webpack/
         * https://developers.google.com/web/fundamentals/primers/service-workers/
         * https://developer.mozilla.org/en-US/docs/Web/API/Service_Worker_API/Using_Service_Workers
-    * Fix SVG crappiness
-    * Build out icons
     * Test https://developers.google.com/web/tools/chrome-devtools/progressive-web-apps
+    * Re-assess with Lighthouse https://developers.google.com/web/progressive-web-apps/checklist
     * Check on an actual Android emulator?
-* Re-assess with Lighthouse https://developers.google.com/web/progressive-web-apps/checklist
-* Custom brand screen?
 
 ## v0.0.17 Better secret management
 
